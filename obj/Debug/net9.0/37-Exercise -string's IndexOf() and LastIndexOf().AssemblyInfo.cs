@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("37-Exercise -string\'s IndexOf() and LastIndexOf()")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f72a2aa24409de7f71a7ab08a3fbf386f156c487")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9236c2e0acc834969912d5c855dff511c13268cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("37-Exercise -string\'s IndexOf() and LastIndexOf()")]
 [assembly: System.Reflection.AssemblyTitleAttribute("37-Exercise -string\'s IndexOf() and LastIndexOf()")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

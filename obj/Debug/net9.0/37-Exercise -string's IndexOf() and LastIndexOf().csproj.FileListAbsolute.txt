@@ -12,3 +12,4 @@ D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and Las
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().pdb
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().genruntimeconfig.cache
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\ref\37-Exercise -string's IndexOf() and LastIndexOf().dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().sourcelink.json
