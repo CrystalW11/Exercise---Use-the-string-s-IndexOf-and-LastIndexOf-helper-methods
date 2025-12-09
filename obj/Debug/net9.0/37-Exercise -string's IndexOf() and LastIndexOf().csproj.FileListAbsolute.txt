@@ -1,0 +1,14 @@
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\bin\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().exe
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\bin\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().deps.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\bin\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().runtimeconfig.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\bin\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\bin\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().GeneratedMSBuildEditorConfig.editorconfig
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().AssemblyInfoInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().AssemblyInfo.cs
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().csproj.CoreCompileInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\refint\37-Exercise -string's IndexOf() and LastIndexOf().dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\37-Exercise -string's IndexOf() and LastIndexOf().genruntimeconfig.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\37-Exercise -string's IndexOf() and LastIndexOf()\obj\Debug\net9.0\ref\37-Exercise -string's IndexOf() and LastIndexOf().dll
